@@ -19,25 +19,25 @@
 **Example Script:** `mods.ExtraPlanets.addSolarEvaporationChamberRecipe(<minecraft:cobblestone>, <minecraft:stone>);`
 
 ## Remove a Tier 4 Rocket recipe from NASA workbench
-`mods.GalacticraftTweaker.removeNASATier4RocketRecipe()` 
+`mods.ExtraPlanets.removeNASATier4RocketRecipe()` 
 
 ## Remove a Tier 5 Rocket recipe from NASA workbench
-`mods.GalacticraftTweaker.removeNASATier5RocketRecipe()` 
+`mods.ExtraPlanets.removeNASATier5RocketRecipe()` 
 
 ## Remove a Tier 6 Rocket recipe from NASA workbench
-`mods.GalacticraftTweaker.removeNASATier6RocketRecipe()` 
+`mods.ExtraPlanets.removeNASATier6RocketRecipe()` 
 
 ## Remove a Tier 7 Rocket recipe from NASA workbench
-`mods.GalacticraftTweaker.removeNASATier7RocketRecipe()` 
+`mods.ExtraPlanets.removeNASATier7RocketRecipe()` 
 
 ## Remove a Tier 8 Rocket recipe from NASA workbench
-`mods.GalacticraftTweaker.removeNASATier8RocketRecipe()` 
+`mods.ExtraPlanets.removeNASATier8RocketRecipe()` 
 
 ## Remove a Tier 9 Rocket recipe from NASA workbench
-`mods.GalacticraftTweaker.removeNASATier9RocketRecipe()` 
+`mods.ExtraPlanets.removeNASATier9RocketRecipe()` 
 
 ## Remove a Tier 10 Rocket recipe from NASA workbench
-`mods.GalacticraftTweaker.removeNASATier10RocketRecipe()` 
+`mods.ExtraPlanets.removeNASATier10RocketRecipe()` 
 
 ## Add a Recipe for the Tier 4/5/6/7/8/9/10 Rocket (This add all 3 chest types for you)
 `mods.ExtraPlanets.addNASATieredRocketRecipe(int tier, IItemStack[] inputs)`
